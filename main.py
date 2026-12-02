@@ -1,4 +1,6 @@
-from utils.calculater import add nums
+from socket import NI_NUMERICHOST
+
+import utils.calculater
 
 if __name__ =="__main__":
-    print(add_nums(1,3))
+    print(utils.calculater.add_nums(1,3))
