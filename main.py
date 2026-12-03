@@ -4,3 +4,5 @@ import utils.calculater
 
 if __name__ =="__main__":
     print(utils.calculater.add_nums(1,3))
+
+    print(utils.calculater.sub_nums(5,2))
